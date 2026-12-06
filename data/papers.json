@@ -4705,6 +4705,77 @@
       "summary": "【タイトル和訳】\n電子タバコの使用と網膜および脈絡膜の構造\n\n【背景・目的】\n電子タバコは従来のタバコより安全な代替品として若年者を中心に広く使用されているが、眼への影響は不明である。本研究の目的は、電子タバコ単独使用、従来のタバコ単独使用、併用、非喫煙の成人において、網膜および脈絡膜の厚みを比較評価することである。\n\n【方法】\n2017年1月から2021年12月の韓国国民健康栄養調査のデータを用いた横断研究である。眼疾患のない19歳以上の成人5023人を対象とし、自己申告の喫煙状況をもとに、中心黄斑厚、神経節細胞層、外層網膜（OR）、網膜神経線維層、中心窩下脈絡膜厚（SFCT）の推定周辺平均値を比較した。\n\n【主な結果】\n調整後平均SFCTは、電子タバコ群（350.80 µm）が非喫煙群（298.70 µm、差 52.10 µm、P<0.001）および従来タバコ群（310.60 µm、差 40.20 µm、P=0.005）より有意に厚く、平均OR厚は非喫煙群より有意に薄かった（124.07 µm vs 127.71 µm、差 -3.64 µm、P=0.006）。多変量解析において、電子タバコ単独使用は非喫煙と比べてSFCT肥厚と関連し（β=54.05 µm、P<0.001）、その関連の強さは従来タバコ（β=14.96 µm、P=0.004）の3倍以上であった。\n\n【結論・臨床的意義】\n電子タバコは安全な代替品と認識されがちだが、累積曝露量が少ないにもかかわらず、非喫煙と比較してSFCT肥厚およびOR菲薄化と独立して関連し、その影響は従来の喫煙よりも顕著であった。\n\n【ひとこと】\n電子タバコが従来の喫煙以上に脈絡膜肥厚や外層網膜菲薄化と強く関連することを示した横断研究として、電子タバコの眼毒性を考慮する上で読む価値があります。",
       "notified": true,
       "scheduled": true
+    },
+    {
+      "pmid": "43139151",
+      "topic": "cornea",
+      "sent_on": "2026-12-06",
+      "title": "Anterior Segment OCT-Derived Posterior Irregularity and Cultured CEC Transplantation Outcomes in Fuchs Endothelial Corneal Dystrophy.",
+      "authors": [
+        "Tomioka Y",
+        "Ueno M",
+        "Kataoka Y",
+        "Imai K",
+        "Toda M",
+        "Inatomi T",
+        "Hayashi K",
+        "Sotozono C",
+        "Holland EJ",
+        "Kinoshita S"
+      ],
+      "journal": "American journal of ophthalmology",
+      "year": "2026",
+      "doi": "10.1016/j.ajo.2026.11.038",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139151/",
+      "summary": "【タイトル和訳】\n前眼部OCTに基づく角膜後面不正指標とFuchs角膜内皮ジストロフィに対する培養角膜内皮細胞移植のアウトカム\n\n【背景・目的】\nFuchs角膜内皮ジストロフィ（FECD）患者において、前眼部OCT（AS-OCT）の高さデータに基づく術前の角膜後面不正指数（SRH）と、培養角膜内皮細胞（CEC）移植術後の滴状角膜形態および視機能予後との関連を評価すること。\n\n【方法】\n前向き介入連続症例研究。2013年12月から2019年1月にデスメ膜研磨を伴う培養CEC移植術を施行したFECD患者21眼を対象とした。術前および術後6か月のSRH値、最高矯正視力、高次収差を評価した。術後滴状角膜の形態に基づき、Prominent群（6眼）とNon-prominent群（15眼）に分類した。対照として正常角膜内皮27眼も比較した。\n\n【主な結果】\n術前SRH中央値はProminent群（6眼）で3.66、Non-prominent群（10眼）で2.64と有意差を認めた（P=0.04）。術後SRH中央値はProminent群（6眼）で2.28、Non-prominent群（15眼）で1.39であった（P=0.02）。術後Non-prominent群は正常対照群と同等のSRH値（1.39対1.38、P=0.22）を達成し、Prominent群より良好な視力（logMAR 0.05対0.35、P<0.01）および低い高次収差を示した。全体の約3分の2の眼で角膜後面がほぼ正常化し、約20/20の視力に達した。\n\n【結論・臨床的意義】\n培養CEC移植術を受けるFECD眼において、術前AS-OCTによるSRH測定値は術後の滴状角膜形態と関連していた。角膜後面不正の術前定量的評価は、患者へのインフォームドコンセントに有用であり、予後予測指標としての発展が期待される。\n\n【ひとこと】\n術前の角膜後面不正の程度（SRH）が、培養角膜内皮細胞移植後の滴状角膜の残存や視力予後を予測する客観的指標となり得ることを示した点で有益な報告です。",
+      "notified": true,
+      "scheduled": true
+    },
+    {
+      "pmid": "42537719",
+      "topic": "vitreous",
+      "sent_on": "2026-12-06",
+      "title": "Neodymium-Doped Yttrium-Aluminum-Garnet Laser Vitreolysis for Primary Symptomatic Vitreous Floaters: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Alnajres A",
+        "Alsenani S",
+        "Almajhadi M",
+        "Alzahrani R",
+        "Alruwaily H",
+        "Almaiman N",
+        "Al-Fakhri AS",
+        "Albloushi AF",
+        "Alkatan HM"
+      ],
+      "journal": "Ophthalmology. Retina",
+      "year": "2026",
+      "doi": "10.1016/j.oret.2026.07.015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42537719/",
+      "summary": "【タイトル和訳】\n原発性症候性硝子体混濁に対するNd:YAGレーザー硝子体溶解術：システマティックレビューおよびメタ解析\n\n【背景・目的】\n症候性硝子体混濁は視覚の質や日常生活を著しく損なう。本研究では、硝子体切除術（PPV）に代わる低侵襲な選択肢として期待されるNd:YAGレーザー硝子体溶解術の有効性と安全性を評価した。\n\n【方法】\nPRISMAに準拠しPROSPERO登録のもと、主要データベース（2000年1月〜2025年7月）を検索した。Nd:YAG治療を受けた18歳以上の症候性硝子体混濁患者を対象とした。主要評価項目はNEI VFQ-25による視覚機能改善、副次評価項目は最高矯正視力（BCVA）、コントラスト感度（CS）、有害事象とし、ランダム効果モデルで解析した。\n\n【主な結果】\n15研究（RCT 2件、観察研究13件）の計718眼が対象となった。NEI VFQ-25複合スコアは有意に改善し（統合WMD = +15.0点; 95% CI, 7.4-22.6; P < 0.001）、CSも有意に改善した（統合SMD = -0.62; 95% CI, -0.81 to -0.43; P < 0.001）。一方、BCVAは変化しなかった（統合WMD = 0.00 logMAR; 95% CI, -0.03 to 0.03）。有害事象は霧視や網膜出血など稀かつ一過性であり、恒久的な視力障害は認められなかった。ただし、非ランダム化研究の多さなどからエビデンスの確実性は限定的であった。\n\n【結論・臨床的意義】\nNd:YAG硝子体溶解術は視力を維持しつつ自覚的視機能やCSを改善し、安全性も良好であった。PPVがより確実な治療である一方、適切に選択された症例では低リスクで有用な選択肢となり得る。\n\n【ひとこと】\n低侵襲治療としての有用性が示されたものの、非ランダム化研究が中心でエビデンスの確実性に限界がある点には留意が必要です。",
+      "notified": true,
+      "scheduled": true
+    },
+    {
+      "pmid": "43139955",
+      "topic": "retina",
+      "sent_on": "2026-12-06",
+      "title": "Clinical characteristics of diffuse-trickling macular atrophy in Japanese patients: overlap with extensive macular atrophy with pseudodrusen-like appearance (EMAP).",
+      "authors": [
+        "Kato Y",
+        "Kawashima H",
+        "Nagashima R",
+        "Kato K",
+        "Kondo M",
+        "Tsunoda K",
+        "Sekiryu T"
+      ],
+      "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+      "year": "2026",
+      "doi": "10.1007/s00417-026-07643-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139955/",
+      "summary": "【タイトル和訳】\n日本人患者におけるdiffuse-trickling型黄斑萎縮の臨床的特徴：偽ドルーゼン様外観を伴う広範な黄斑萎縮（EMAP）との重複\n\n【背景・目的】\n眼底自発蛍光（FAF）にてdiffuse-trickling型地図状萎縮およびEMAPに類似した所見を示す日本人黄斑萎縮患者を対象に、その臨床的および電気生理学的特徴を明らかにすること。\n\n【方法】\n1年以上の経過観察が行われた日本人43例81眼を対象とする多施設後ろ向き研究。臨床所見、マルチモーダルイメージング、暗順応10.0（DA 10.0）を含む全視野網膜電図（ERG）、ならびに視力（VA）、中心網膜厚（CRT）、中心窩下脈絡膜厚（SCT）の変化を解析した。\n\n【主な結果】\n平均年齢は71.0±9.0歳、平均追跡期間は65.3±43.5か月。初発症状は夜間視力障害が最多（41.9%）であった。logMAR視力は0.27から0.85へ悪化し（p<0.001）、CRTおよびSCTは有意に減少した（ともにp<0.001）。低自発蛍光病変は拡大を認めた。白色点状病変が91.4%、基底層板状ドルーゼンが74.1%、網膜下ドルーゼノイド沈着（SDD）が37.7%にみられ、黄斑新生血管は16.0%に生じた。DA 10.0 ERG応答は71.6%で低下しており、特徴的な波形パターンは示さず、赤道部近傍の白色点状病変やSDDと関連した。C型肝炎ウイルス感染は16.3%に認められた。\n\n【結論・臨床的意義】\n本表現型の日本人患者は夜間視力障害や進行性萎縮、DA 10.0 ERG応答低下、周辺部構造異常を高頻度に示し、欧米の報告と多くの類似点があった。ただし対照群がないため、本知見は記述的かつ仮説生成的な位置づけである。\n\n【ひとこと】\n日本人におけるEMAPやdiffuse-trickling類似例の網膜電図を含む臨床像を把握する上で価値が高いが、対照群を欠く点に留意して解釈すべきである。",
+      "notified": true,
+      "scheduled": true
     }
   ]
 }
