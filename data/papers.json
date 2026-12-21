@@ -5661,6 +5661,82 @@
       "summary": "【タイトル和訳】\n裂孔原性網膜剥離に対するシリコーンオイル挿入術後12か月網膜再剥離の術前予測モデルの開発と外部検証\n\n【背景・目的】\n裂孔原性網膜剥離に対するシリコーンオイルタンポナーデ後の網膜再剥離予測は困難である。本研究では、シリコーンオイル併用の初回硝子体手術後12か月時点における再剥離の術前予測モデルを開発し、外部検証を行うことを目的とした。\n\n【方法】\n2施設の後方視的コホート（開発群701例、外部検証群308例）を対象とした。10個の事前規定予測因子と6種のアルゴリズムを評価し、選択されたモデルを再調整なしで外部適用した。識別能、較正能、決定曲線分析による理論的純便益を評価した。\n\n【主な結果】\n再剥離率は開発群12.3%（86/701例）、検証群14.9%（46/308例）であった。剥離範囲、増殖性硝子体網膜症グレード、眼軸長、下方裂孔、水晶体状態を用いたロジスティック回帰モデルが選択された。AUROCは内部0.861、外部0.891であり、Average Precisionは内部0.589、外部0.585であった。外部較正能は傾き0.848、切片-0.233、Brierスコア0.085とわずかな過大予測を認めた。外部検証での再剥離率は低・中・高リスク層で各2.4%、8.1%、46.8%であり、高リスク層が再剥離の80.4%を捉えた。閾値5%〜30%で理論的純便益は正であった。\n\n【結論・臨床的意義】\n本モデルは外部検証でも識別能を維持しリスク層別化に有用であったが、後方視的成績のみでは臨床的有効性は確立できず、臨床導入には前向き多施設検証が必要である。\n\n【ひとこと】\n日常臨床で把握可能な5つの術前因子のみで高い識別能を示した実用的なモデルですが、後方視的研究にとどまる点に留意が必要です。",
       "notified": true,
       "scheduled": true
+    },
+    {
+      "pmid": "43216800",
+      "topic": "cornea",
+      "sent_on": "2026-12-21",
+      "title": "A Novel Ocular Role for Draxin: Mediating Trophic and Neuroregenerative Effects in Corneal Wound Healing.",
+      "authors": [
+        "Guaiquil VH",
+        "Xiao C",
+        "Nguyen K",
+        "Luo Y",
+        "Lara-Newman D",
+        "Zhou Q",
+        "Rosenblatt MI"
+      ],
+      "journal": "The ocular surface",
+      "year": "2026",
+      "doi": "10.1016/j.jtos.2026.12.005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216800/",
+      "summary": "【タイトル和訳】\nDraxinの新たな眼内での役割：角膜創傷治癒における栄養効果および神経再生効果の媒介\n\n【背景・目的】\n軸索ガイダンス蛋白質は末梢神経系や角膜の再生に関与することが知られている。発生期に軸索伸長の反発因子として作用する分泌蛋白質Draxinは角膜上皮に高発現しているが、眼における役割や角膜創傷治癒への影響は未解明であった。本研究は、角膜上皮および神経再生におけるDraxinの効果を評価することを目的とした。\n\n【方法】\nin vitroおよびin vivo実験系を用いて角膜上皮と神経再生に対するDraxinの効果を評価した。角膜上皮細胞のスクラッチアッセイ、三叉神経節ニューロン培養、角膜上皮損傷マウスモデルを用い、さらに中和抗体を用いてDCC受容体の関与を検証した。\n\n【主な結果】\nDraxinは角膜上皮損傷後に発現が上昇した。in vitroにおいて角膜上皮細胞の創閉鎖を加速させ、三叉神経節ニューロンの広範な神経突起伸長と分岐を誘導した。in vivoでもマウスの角膜上皮治癒および神経再生を促進した。機序検討では、DCC受容体の阻害により単離ニューロンにおけるDraxinの成長促進効果が完全に消失した。\n\n【結論・臨床的意義】\nDraxinは角膜において栄養効果および神経再生効果を有し、角膜損傷を治療するための有望な治療標的となり得る。\n\n【ひとこと】\n発生期の軸索反発因子であるDraxinが、角膜創傷部ではDCC受容体を介して上皮と神経の再生を強力に促すことを示した興味深い報告です。",
+      "notified": true,
+      "scheduled": true
+    },
+    {
+      "pmid": "42240673",
+      "topic": "vitreous",
+      "sent_on": "2026-12-21",
+      "title": "Predictors of visual outcomes after vitrectomy for submacular hemorrhage due to polypoidal choroidal vasculopathy.",
+      "authors": [
+        "Chihara Y",
+        "Kimura S",
+        "Doi S",
+        "Hosokawa MM",
+        "Shiode Y",
+        "Matoba R",
+        "Morita T",
+        "Akatsuka R",
+        "Morizane Y"
+      ],
+      "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+      "year": "2026",
+      "doi": "10.1007/s00417-026-07287-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42240673/",
+      "summary": "【タイトル和訳】\nポリープ状脈絡膜血管症による黄斑下出血に対する硝子体手術後の視力予後予測因子\n\n【背景・目的】\nポリープ状脈絡膜血管症（PCV）に続発した黄斑下出血（SMH）に対する硝子体手術併用血腫移動術後の視力予後をSS-OCTで評価し、術後の良好な最高矯正視力（BCVA）に関連する術前因子を特定すること。\n\n【方法】\nPCV続発SMHに対し網膜下組織プラスミノーゲンアクチベータ（tPA）注入と空気またはガスタンポナーデを伴う硝子体手術を施行し、6か月以上追跡した43眼の後ろ向き研究。SS-OCTにて外境界膜（ELM）とエリプソイドゾーンの連続性、中心網膜厚（CRT）、色素上皮剥離（PED）の有無、SMHの高さ・直径、SMH凝固度を反映するコントラスト雑音比を測定し、最終BCVAとの関連を重回帰分析等で評価した。\n\n【主な結果】\n平均SMH高は術前654.6±307.5 μmから術後1か月で29.1±73.7 μmへと有意に減少した（P<0.001）。BCVAはベースラインの0.97±0.56から術後1か月で0.64±0.51、最終観察時で0.55±0.58へと有意に改善した（ともにP≦0.004）。重回帰分析の結果、術前のELM連続性（P<0.001）とベースラインBCVA（P<0.05）が最終的な良好なBCVAの独立した予測因子として同定された。\n\n【結論・臨床的意義】\nPCV続発SMHに対する硝子体手術を用いた血腫移動術は効果的で持続的な視力改善をもたらし、術前ELMの連続性と術前視力が術後視力予後の強力な予測因子となる。\n\n【ひとこと】\nPCVに伴う黄斑下出血例において、術前視力に加えSS-OCTによる外境界膜の残存状態が術後の視力予後を予測する重要な指標となる点を確認する上で参考になる論文です。",
+      "notified": true,
+      "scheduled": true
+    },
+    {
+      "pmid": "43212085",
+      "topic": "retina",
+      "sent_on": "2026-12-21",
+      "title": "Genetic risk score associated with chromosome 1 and 10 polymorphisms may not affect visual or anatomic response of neovascular age-related macular degeneration to anti-VEGF injections.",
+      "authors": [
+        "Amoaku WM",
+        "Gale R",
+        "Dhar-Munshi S",
+        "Pappas C",
+        "Amoaku RGS",
+        "Amoaku R",
+        "Hageman J",
+        "Mehta R",
+        "Akhtar R",
+        "Silvestri V",
+        "Cushley L",
+        "Vernon S",
+        "Virgili G",
+        "Hageman GS",
+        "Silvestri G"
+      ],
+      "journal": "The British journal of ophthalmology",
+      "year": "2026",
+      "doi": "10.1136/bjo-2025-328091",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/",
+      "summary": "【タイトル和訳】\n第1染色体および第10染色体多型に関連する遺伝的リスクスコアは、新生血管型加齢黄斑変性の抗VEGF注射に対する視機能および解剖学的反応に影響しない可能性がある\n\n【背景・目的】\n加齢黄斑変性（AMD）の遺伝的リスク因子は確立されているが、抗VEGF治療反応性に及ぼす影響は未だ明確ではない。本研究では、第1染色体、第10染色体およびC3におけるAMD遺伝的リスクプロファイルと、新生血管型AMD（nAMD）に対する抗VEGF治療反応性との関連を検証した。\n\n【方法】\n抗VEGF薬（ラニビズマブまたはアフリベルセプト）による治療を受け、24か月以上追跡された60歳超のnAMD患者を対象とした。既知のAMD関連一塩基多型（SNP）を測定し、遺伝子型リスクプロファイル（低・中・高リスク）に分類した。最高矯正視力（BCDVA）と中心網膜厚（CRT）のベースラインからの変化を評価した。\n\n【主な結果】\n540名695眼を解析した。平均BCDVAは3、12、24か月時点でそれぞれ6.2文字、6.84文字、5.14文字改善した。CRTは治療後3か月までに有意に減少し、24か月まで安定した。ベースライン値で調整後、3か月および24か月時点のBCDVAならびにCRT変化量は遺伝子型リスク群間で有意差を認めなかった。2つのSNP（rs1061170のCC、rs12144939のGG）でCRT変化に境界域の有意差を認めたが、ベースラインCRT調整後は有意差が消失した。\n\n【結論・臨床的意義】\nAMD関連の遺伝子多型が抗VEGF治療の機能的および形態的反応性に及ぼす影響は有意ではなかった。\n\n【ひとこと】\nAMD発症に関わる主要な遺伝的リスクが高くても、抗VEGF抗体療法の反応性は同等に期待できることを示すデータです。",
+      "notified": true,
+      "scheduled": true
     }
   ]
 }
